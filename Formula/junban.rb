@@ -1,8 +1,8 @@
 class Junban < Formula
   desc "Tool for managing compute jobs on a single machine"
   homepage "https://github.com/masakiaota/junban"
-  url "https://github.com/masakiaota/junban/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "4e1aee35c0e36aaeb3f773128aa14377e0d82673152f95ceba5587d7ee24620f"
+  url "https://github.com/masakiaota/junban/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "8ea20dc7445cb4f068466299010872ea93b9c5a3bb324a318c5a99659ade49d"
   license "GPL-2.0-or-later"
 
   def install
